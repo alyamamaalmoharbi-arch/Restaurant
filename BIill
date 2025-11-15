@@ -2,3 +2,6 @@ read item 1,item2,item3
 bill=item1+item2+item3
 print billif bill>50 the give 20% discount else no discount
 print revside biil
+add open system
+if the customer is regular add points.
+if 50 points give 10 OMR reduction
